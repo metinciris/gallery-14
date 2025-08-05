@@ -1,0 +1,303 @@
+<?xml version="1.0"?>
+<image xmlns="http://www.vips.ecs.soton.ac.uk//dzsave" date="2025-08-05T17:25:39.277431+03" version="8.15.2">
+  <properties>
+    <property>
+      <name>width</name>
+      <value type="gint">54912</value>
+    </property>
+    <property>
+      <name>height</name>
+      <value type="gint">40512</value>
+    </property>
+    <property>
+      <name>bands</name>
+      <value type="gint">4</value>
+    </property>
+    <property>
+      <name>xoffset</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>yoffset</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>xres</name>
+      <value type="gdouble">341.29692832764505</value>
+    </property>
+    <property>
+      <name>yres</name>
+      <value type="gdouble">341.29692832764505</value>
+    </property>
+    <property>
+      <name>vips-loader</name>
+      <value type="VipsRefString">openslideload</value>
+    </property>
+    <property>
+      <name>slide-level</name>
+      <value type="gint">0</value>
+    </property>
+    <property>
+      <name>aperio.AppMag</name>
+      <value type="VipsRefString">4</value>
+    </property>
+    <property>
+      <name>aperio.Date</name>
+      <value type="VipsRefString">08 . 05 . 25</value>
+    </property>
+    <property>
+      <name>aperio.Filename</name>
+      <value type="VipsRefString">x20</value>
+    </property>
+    <property>
+      <name>aperio.Filtered</name>
+      <value type="VipsRefString">5</value>
+    </property>
+    <property>
+      <name>aperio.Focus Offset</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.ICC Profile</name>
+      <value type="VipsRefString">ScanScope v1</value>
+    </property>
+    <property>
+      <name>aperio.ImageID</name>
+      <value type="VipsRefString">2001179</value>
+    </property>
+    <property>
+      <name>aperio.Left</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.LineAreaXOffset</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.LineAreaYOffset</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.LineCameraSkew</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.MPP</name>
+      <value type="VipsRefString">2.930</value>
+    </property>
+    <property>
+      <name>aperio.OriginalWidth</name>
+      <value type="VipsRefString">54912</value>
+    </property>
+    <property>
+      <name>aperio.Originalheight</name>
+      <value type="VipsRefString">40512</value>
+    </property>
+    <property>
+      <name>aperio.Parmset</name>
+      <value type="VipsRefString">USM Filter</value>
+    </property>
+    <property>
+      <name>aperio.ScanScope ID</name>
+      <value type="VipsRefString">MVMWSI</value>
+    </property>
+    <property>
+      <name>aperio.StripeWidth</name>
+      <value type="VipsRefString">2040</value>
+    </property>
+    <property>
+      <name>aperio.Time</name>
+      <value type="VipsRefString">10:07:37</value>
+    </property>
+    <property>
+      <name>aperio.Top</name>
+      <value type="VipsRefString">0.0</value>
+    </property>
+    <property>
+      <name>aperio.User</name>
+      <value type="VipsRefString">b414003d - 95c6 - 48b0 - 9369 - 8010ed517ba7</value>
+    </property>
+    <property>
+      <name>openslide.associated.thumbnail.height</name>
+      <value type="VipsRefString">755</value>
+    </property>
+    <property>
+      <name>openslide.associated.thumbnail.width</name>
+      <value type="VipsRefString">1024</value>
+    </property>
+    <property>
+      <name>openslide.comment</name>
+      <value type="VipsRefString">Aperio Image Library v10.0.51
+54912x40512[0, 0 54912x40512](192x192) JPEG / RGB Q = 90 | AppMag = 4 | StripeWidth = 2040 | ScanScope ID = MVMWSI | Filename = x20 | Date = 08 . 05 . 25 | Time = 10:07:37 | User = b414003d - 95c6 - 48b0 - 9369 - 8010ed517ba7 | Parmset = USM Filter | MPP = 2.930 | Left = 0.0 | Top = 0.0 | LineCameraSkew = 0.0 | LineAreaXOffset = 0.0 | LineAreaYOffset = 0.0 | Focus Offset = 0.0 | ImageID = 2001179 | OriginalWidth = 54912 | Originalheight = 40512 | Filtered = 5 | ICC Profile = ScanScope v1</value>
+    </property>
+    <property>
+      <name>openslide.level-count</name>
+      <value type="VipsRefString">6</value>
+    </property>
+    <property>
+      <name>openslide.level[0].downsample</name>
+      <value type="VipsRefString">1</value>
+    </property>
+    <property>
+      <name>openslide.level[0].height</name>
+      <value type="VipsRefString">40512</value>
+    </property>
+    <property>
+      <name>openslide.level[0].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[0].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[0].width</name>
+      <value type="VipsRefString">54912</value>
+    </property>
+    <property>
+      <name>openslide.level[1].downsample</name>
+      <value type="VipsRefString">4</value>
+    </property>
+    <property>
+      <name>openslide.level[1].height</name>
+      <value type="VipsRefString">10128</value>
+    </property>
+    <property>
+      <name>openslide.level[1].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[1].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[1].width</name>
+      <value type="VipsRefString">13728</value>
+    </property>
+    <property>
+      <name>openslide.level[2].downsample</name>
+      <value type="VipsRefString">16</value>
+    </property>
+    <property>
+      <name>openslide.level[2].height</name>
+      <value type="VipsRefString">2532</value>
+    </property>
+    <property>
+      <name>openslide.level[2].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[2].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[2].width</name>
+      <value type="VipsRefString">3432</value>
+    </property>
+    <property>
+      <name>openslide.level[3].downsample</name>
+      <value type="VipsRefString">64</value>
+    </property>
+    <property>
+      <name>openslide.level[3].height</name>
+      <value type="VipsRefString">633</value>
+    </property>
+    <property>
+      <name>openslide.level[3].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[3].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[3].width</name>
+      <value type="VipsRefString">858</value>
+    </property>
+    <property>
+      <name>openslide.level[4].downsample</name>
+      <value type="VipsRefString">255.09855199648968</value>
+    </property>
+    <property>
+      <name>openslide.level[4].height</name>
+      <value type="VipsRefString">159</value>
+    </property>
+    <property>
+      <name>openslide.level[4].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[4].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[4].width</name>
+      <value type="VipsRefString">215</value>
+    </property>
+    <property>
+      <name>openslide.level[5].downsample</name>
+      <value type="VipsRefString">1014.8444444444444</value>
+    </property>
+    <property>
+      <name>openslide.level[5].height</name>
+      <value type="VipsRefString">40</value>
+    </property>
+    <property>
+      <name>openslide.level[5].tile-height</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[5].tile-width</name>
+      <value type="VipsRefString">192</value>
+    </property>
+    <property>
+      <name>openslide.level[5].width</name>
+      <value type="VipsRefString">54</value>
+    </property>
+    <property>
+      <name>openslide.mpp-x</name>
+      <value type="VipsRefString">2.9300000000000002</value>
+    </property>
+    <property>
+      <name>openslide.mpp-y</name>
+      <value type="VipsRefString">2.9300000000000002</value>
+    </property>
+    <property>
+      <name>openslide.objective-power</name>
+      <value type="VipsRefString">4</value>
+    </property>
+    <property>
+      <name>openslide.quickhash-1</name>
+      <value type="VipsRefString">79b031fdb496c37bcc6a8c551f1266672db4f8640ea9ce0be5817ce4c26472b0</value>
+    </property>
+    <property>
+      <name>openslide.vendor</name>
+      <value type="VipsRefString">aperio</value>
+    </property>
+    <property>
+      <name>tiff.ImageDescription</name>
+      <value type="VipsRefString">Aperio Image Library v10.0.51
+54912x40512[0, 0 54912x40512](192x192) JPEG / RGB Q = 90 | AppMag = 4 | StripeWidth = 2040 | ScanScope ID = MVMWSI | Filename = x20 | Date = 08 . 05 . 25 | Time = 10:07:37 | User = b414003d - 95c6 - 48b0 - 9369 - 8010ed517ba7 | Parmset = USM Filter | MPP = 2.930 | Left = 0.0 | Top = 0.0 | LineCameraSkew = 0.0 | LineAreaXOffset = 0.0 | LineAreaYOffset = 0.0 | Focus Offset = 0.0 | ImageID = 2001179 | OriginalWidth = 54912 | Originalheight = 40512 | Filtered = 5 | ICC Profile = ScanScope v1</value>
+    </property>
+    <property>
+      <name>tiff.ResolutionUnit</name>
+      <value type="VipsRefString">centimeter</value>
+    </property>
+    <property>
+      <name>tiff.XResolution</name>
+      <value type="VipsRefString">3412.96923828125</value>
+    </property>
+    <property>
+      <name>tiff.YResolution</name>
+      <value type="VipsRefString">3412.96923828125</value>
+    </property>
+    <property>
+      <name>slide-associated-images</name>
+      <value type="VipsRefString">thumbnail</value>
+    </property>
+    <property>
+      <name>vips-sequential</name>
+      <value type="gint">1</value>
+    </property>
+  </properties>
+</image>
